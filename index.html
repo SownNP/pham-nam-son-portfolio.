@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phạm Nam Sơn — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio cá nhân của Phạm Nam Sơn: lập trình web, SQL Server, C#, JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container row">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">S</div>
+          <div>
+            <h1 class="title">Phạm Nam Sơn</h1>
+            <p class="subtitle">Web Developer • SQL Server • C# • JavaScript</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#about">Giới thiệu</a>
+          <a href="#projects">Dự án</a>
+          <a href="#skills">Kỹ năng</a>
+          <a href="#contact">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-text">
+          <h2>Xây dựng sản phẩm web nhanh, gọn, hiệu quả.</h2>
+          <p>
+            Tôi là sinh viên CNTT đam mê phát triển web full‑stack (.NET, SQL
+            Server, JavaScript). Mục tiêu: tạo ra trải nghiệm mượt mà và tối ưu
+            hiệu năng.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Xem dự án</a>
+            <a class="btn ghost" href="#contact">Kết nối</a>
+          </div>
+        </div>
+        <div
+          class="hero-card"
+          role="img"
+          aria-label="Ảnh minh hoạ lập trình web"
+        >
+          <div class="hero-badge"># HUSTLE</div>
+          <div class="grid">
+            <div class="cell">HTML</div>
+            <div class="cell">CSS</div>
+            <div class="cell">JS</div>
+            <div class="cell">C#</div>
+            <div class="cell">SQL</div>
+            <div class="cell">.NET</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <h3>Giới thiệu</h3>
+        <p>
+          Tôi cao 1m85, nặng 74kg, yêu thích chạy bộ. Định hướng nghề nghiệp:
+          Web/Full‑stack developer (C#, .NET Core, SQL Server, Front‑end JS).
+          Tôi xây dựng website bán đặc sản địa phương, hệ thống quản lý sinh
+          viên và nhiều demo học tập.
+        </p>
+      </section>
+
+      <section id="projects" class="section container">
+        <h3>Dự án tiêu biểu</h3>
+        <div class="cards">
+          <article class="card">
+            <h4>Online Sales Management</h4>
+            <p>
+              Thiết kế UML (Use Case, Class, Sequence, Activity) và prototype
+              trang bán hàng. Công nghệ: HTML/CSS/JS, OpenCart.
+            </p>
+            <ul>
+              <li>Giỏ hàng, danh mục, SEO cơ bản</li>
+              <li>Tối ưu UI, hỗ trợ tiếng Việt</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h4>Student Management (VB.NET + SQL Server)</h4>
+            <p>
+              CRUD Sinh viên/Khoa/Môn học/Kết quả. Đăng nhập, DataGridView, báo
+              cáo đơn giản.
+            </p>
+          </article>
+          <article class="card">
+            <h4>Portfolio cá nhân</h4>
+            <p>
+              Trang này: responsive, điểm Lighthouse cao, dễ deploy GitHub
+              Pages/Netlify.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <h3>Kỹ năng</h3>
+        <div class="tag-cloud" aria-label="Danh sách kỹ năng">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span
+          ><span>SQL Server</span> <span>C#</span><span>.NET Core</span
+          ><span>Git</span><span>OpenCart</span> <span>UML</span
+          ><span>Responsive</span><span>REST API</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h3>Liên hệ</h3>
+        <p>
+          Ưu tiên Zalo:
+          <a href="https://zalo.me" target="_blank" rel="noopener">zalo.me</a>
+        </p>
+        <form class="contact-form" onsubmit="return submitForm(event)">
+          <label
+            >Họ tên
+            <input
+              type="text"
+              name="name"
+              placeholder="Nhập họ tên của bạn"
+              required
+            />
+          </label>
+          <label
+            >Email
+            <input
+              type="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <label
+            >Tin nhắn
+            <textarea
+              name="message"
+              rows="4"
+              placeholder="Lời nhắn của bạn..."
+            ></textarea>
+          </label>
+          <button class="btn primary" type="submit">Gửi nhanh</button>
+          <p
+            id="form-status"
+            class="status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        © <span id="year"></span> Phạm Nam Sơn. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
